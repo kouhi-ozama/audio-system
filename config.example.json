@@ -1,0 +1,15 @@
+{
+  "_comment": "このファイルをコピーして config.json を作成し、各値を環境に合わせて編集してください。",
+  "spreadsheet_id":    "YOUR_SPREADSHEET_ID",
+  "sheet_gid":         "YOUR_SHEET_GID",
+  "gas_webapp_url":    "YOUR_GAS_WEBAPP_URL",
+  "paths": {
+    "template_dir":    "Z:\\path\\to\\template",
+    "output_dir":      "Z:\\path\\to\\output"
+  },
+  "options": {
+    "fetch_retry_count": 3,
+    "fetch_retry_wait":  2.0,
+    "gas_timeout":       60
+  }
+}
